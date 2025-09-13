@@ -1,0 +1,16 @@
+# environnement virtuel
+gen_corp_venv/
+gen_corp_venv/*
+
+# fichiers Python usuels
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.env
+
+# caches divers
+*.DS_Store
+*.swp
+*.swo
