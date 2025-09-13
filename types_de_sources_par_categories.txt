@@ -1,0 +1,8 @@
+{
+    "soulignement": ["roman original", "article scientifique", "essai","roman","rapport", "article encyclopédique"],
+    "commentaire": ["tweet", "article Wikipédia", "post de forum"],
+    "synthèse": ["rapport", "article encyclopédique", "ouvrage collectif","roman","manuel"],
+    "brouillon": ["note personnelle", "email", "discussion orale"],
+    "article": ["email", "pdf", "web", "papier"],
+#    "texte_libre": ["libre"]
+}
